@@ -2,56 +2,51 @@
 
 Université Hassan II · FSBM Casablanca · Module *Analyse de Données et classification* · Pr. CHEMLAL Yman · 2026-2027
 
-Analyse de 300 étudiants (Biologie, Chimie, Informatique) avec les trois méthodes du cours : **régression linéaire simple**, **ANOVA à un facteur**, **khi-deux d'indépendance** (+ bonus de l'énoncé : régression multiple, Kruskal-Wallis).
+Dans ce projet, j'analyse 300 étudiants (Biologie, Chimie, Informatique) avec trois méthodes : la **régression linéaire simple**, l'**ANOVA à un facteur** et le **test du khi-deux d'indépendance**. J'ai aussi fait les deux bonus de l'énoncé : la régression multiple et le test de Kruskal-Wallis.
 
-**Sources utilisées, et elles seules** : l'énoncé du projet (zones TODO), le squelette `projet_etudiant.py`, `donnees_projet.csv` et les polycopiés de cours (parties 1 à 6). Notations et formules sont celles du cours (y = ax + b, SSbtw/SSwi, σ calculé avec division par n, force de r : faible 0–0,3 / modérée 0,3–0,7 / forte 0,7–1, etc.).
-Les données sont simulées ; **aucune donnée n'a été générée ni remplacée** : le fichier original n'est jamais modifié.
+Je me suis basé sur l'énoncé du projet (les zones TODO), le squelette `projet_etudiant.py` et le fichier `donnees_projet.csv`. Les données sont simulées. Je n'ai ni créé ni remplacé aucune donnée : le fichier original n'est jamais modifié.
 
 ## Contenu
 
-| Fichier | Rôle |
+| Fichier | À quoi il sert |
 |---|---|
-| `rapport_projet_statistique.pdf` | Rapport (7 pages). **Compléter noms et groupe sur la page de garde.** |
-| `projet_etudiant.ipynb` | Notebook complet, déjà exécuté |
-| `projet_etudiant.py` | Même code en script (cellules `# %%`), squelette de l'énoncé complété |
-| `donnees_projet.csv` | Données originales, intactes |
-| `donnees_projet_prepare.csv` | Colonnes originales + `heures_etude_clean` + `valeur_aberrante_heures_etude` |
-| `figures/` | 8 graphiques (PNG) |
-| `resultats.json` | Résultats clés exportés par le script (source des chiffres du rapport) |
-| `construire_notebook.py`, `generer_rapport.py` | Reconstruisent le notebook et le PDF |
-| `requirements.txt` | Dépendances |
+| `rapport_projet_statistique.docx` | Le rapport final (9 pages) |
+| `projet_etudiant.ipynb` | Le notebook complet, déjà exécuté |
+| `projet_etudiant.py` | Le même code en script, avec le squelette de l'énoncé complété |
+| `donnees_projet.csv` | Les données originales, sans aucune modification |
+| `donnees_projet_prepare.csv` | Les données originales + les colonnes `heures_etude_clean` et `valeur_aberrante_heures_etude` |
+| `figures/` | Les 8 graphiques (PNG) |
+| `resultats.json` | Les résultats importants, enregistrés par le script |
+| `construire_notebook.py` | Reconstruit le notebook |
+| `requirements.txt` | Les bibliothèques à installer |
 
-## Exécution
+## Comment l'exécuter
 
 ```bash
-pip install -r requirements.txt        # Python >= 3.9
-python projet_etudiant.py              # toute l'analyse ; régénère figures/, CSV préparé, resultats.json
-jupyter notebook projet_etudiant.ipynb # ou ouvrir le notebook (Restart & Run All)
-
-# Optionnel
-python construire_notebook.py          # reconstruit le notebook exécuté
-python generer_rapport.py              # reconstruit le PDF (police DejaVu, chemin Linux : adapter FD sous Windows/macOS)
+pip install -r requirements.txt        # Python 3.9 ou plus
+python projet_etudiant.py              # lance toute l'analyse et recrée les figures, le CSV préparé et resultats.json
+jupyter notebook projet_etudiant.ipynb # ou ouvrir le notebook puis faire Restart & Run All
 ```
-`donnees_projet.csv` doit être dans le même dossier que le script. Aucun aléa : résultats identiques à chaque exécution.
 
-## Démarche
+Il faut mettre `donnees_projet.csv` dans le même dossier que le script. Il n'y a pas d'aléatoire, donc on obtient les mêmes résultats à chaque fois.
 
-1. **Nettoyage** (collecter → nettoyer → analyser → décider) : 6 valeurs manquantes (`heures_etude`) et 4 (`heures_sommeil`) → lignes retirées uniquement dans l'analyse qui utilise la variable, sans imputation. 1 valeur aberrante (étudiant n° 18 : 95 h/semaine, Z ≈ 14) → **isolée** (colonne indicatrice + `heures_etude_clean`), ni corrigée ni supprimée du fichier, conformément au conseil du cours (partie 2 : « isolez-les »). Effet mesuré : r = 0,40 avec, 0,68 sans.
-2. **Pour chaque test** : H0/H1, α = 0,05, conditions, calcul à la main avec les formules du cours, comparaison avec scipy (`assert` dans le code), décision (valeur critique **et** p-value), interprétation.
+## Ma démarche
+
+1. **Nettoyage** : il y a 6 valeurs manquantes dans `heures_etude` et 4 dans `heures_sommeil`. Je retire seulement les lignes concernées dans l'analyse qui utilise la variable, et je n'invente aucune valeur. Il y a aussi une valeur aberrante : l'étudiant n° 18 a écrit 95 h d'étude par semaine (Z ≈ 14). Je ne la corrige pas et je ne la supprime pas du fichier, je la mets de côté. Avec cette valeur, r = 0,40 ; sans elle, r = 0,68.
+2. **Pour chaque test** : j'écris H0 et H1, je prends α = 0,05, je vérifie les conditions, je fais le calcul à la main, je le compare avec scipy (avec des `assert` dans le code), je décide (avec la valeur critique **et** la p-value) puis j'interprète.
 
 ## Résultats principaux
 
 | Méthode | Résultat |
 |---|---|
-| Régression simple (n = 293) | note = 0,544 × heures + 6,20 ; r = 0,68 (modérée) ; R² = 0,46 ; pente significative (p < 0,0001), IC 95 % [0,48 ; 0,61] ; prédiction 10 h : 11,65 ; 40 h : impossible (hors plage, > 20) ; résidus OK (Shapiro p = 0,49) |
-| Régression multiple (bonus) | + moyenne au bac : R² = 0,51 |
-| ANOVA (n = 300) | F(2 ; 297) = 29,8 > F critique 3,03 ; p < 0,0001 ; η² = 0,17 ; Tukey : Informatique > Biologie > Chimie ; Kruskal-Wallis concordant |
-| Khi-2 logement × assiduité | χ² = 42,2 > 9,49 (ddl 4) ; p < 0,0001 ; V = 0,27 → variables dépendantes |
-| Khi-2 sexe × filière | χ² = 1,64 < 5,99 (ddl 2) ; p = 0,44 ; V = 0,07 → H0 non rejetée |
+| Régression simple (n = 293) | note = 0,544 × heures + 6,20 ; r = 0,68 (relation modérée) ; R² = 0,46 ; la pente est significative (p < 0,0001), IC 95 % [0,48 ; 0,61] ; pour 10 h on prédit 11,65 ; pour 40 h on ne peut pas prédire (hors de la plage des données, et la note dépasserait 20) ; les résidus sont corrects (Shapiro p = 0,49) |
+| Régression multiple (bonus) | avec la moyenne au bac en plus, R² = 0,51 |
+| ANOVA (n = 300) | F(2 ; 297) = 29,8, plus grand que le F critique 3,03 ; p < 0,0001 ; η² = 0,17 ; Tukey : Informatique > Biologie > Chimie ; Kruskal-Wallis donne la même conclusion |
+| Khi-2 logement × assiduité | χ² = 42,2 > 9,49 (ddl = 4) ; p < 0,0001 ; V = 0,27 → les deux variables sont liées |
+| Khi-2 sexe × filière | χ² = 1,64 < 5,99 (ddl = 2) ; p = 0,44 ; V = 0,07 → on ne rejette pas H0 |
 
-Ces résultats décrivent des **associations**, non des causalités (partie 3, ch. 14), sur des données simulées.
+Ces résultats montrent des **liens** entre les variables, pas des causes. Les données sont simulées.
 
-## Points à connaître
+## À savoir
 
-* **Demandés par l'énoncé mais non détaillés dans les polycopiés fournis** : test de r et test de la pente (statistique t de Student), intervalle de confiance de la pente, tests de Shapiro-Wilk et de Levene, Tukey HSD, condition E ≥ 5, V de Cramér, Kruskal-Wallis. Ils sont inclus parce que les TODO les exigent ; les formules utilisées sont rappelées dans le notebook.
-* **Retiré par rapport à la première version** (car absent de l'énoncé et du cours) : corrélation de Spearman, courbe quadratique, distance de Cook, test de Levene sur les résidus, test de Welch sur les valeurs manquantes, ω², f de Cohen, ε², test de Bartlett, intervalles de prédiction, R² ajusté et tests F de la régression multiple, résidus standardisés du khi-2, graphique de Tukey, histogramme des résidus, seuils de Cohen pour η².
+* Certains tests ne sont pas expliqués en détail dans les documents que j'avais, mais l'énoncé les demande, donc je les ai faits : le test de r et de la pente (statistique t de Student), l'intervalle de confiance de la pente, les tests de Shapiro-Wilk et de Levene, le test de Tukey, la condition E ≥ 5, le V de Cramér et le test de Kruskal-Wallis. Le notebook rappelle les formules utilisées.
