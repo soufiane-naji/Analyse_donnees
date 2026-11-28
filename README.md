@@ -1,51 +1,57 @@
-<h2>Hey 👋, I'm <a href="https://stanleylim.me/">Stanley</a></h2>
-<p>I'm currently a software engineer at <strong><a href="https://www.snapchat.com/">Snapchat</a></strong> and formerly at <strong><a href="https://aws.amazon.com/">AWS</a></strong> based in 🌁 Seattle. I am working on some side projects, learning a couple new dishes, and trying to conquer the world as Tannu Tuva in HOI4.</p>
-<p><a href="https://stanleylim.me"><img src="https://img.shields.io/badge/-stanleylim.me-4E69C8?style=flat-square&amp;labelColor=4E69C8&amp;logo=Firefox&amp;link=https://stanleylim.me" alt="Website Badge"></a> <a href="https://medium.com/@serbis"><img src="https://img.shields.io/badge/-@serbis-14c767?style=flat-square&amp;labelColor=14c767&amp;logo=Medium&amp;link=https://medium.com/@serbis" alt="Medium Badge"></a> <a href="https://www.linkedin.com/in/serbis/"><img src="https://img.shields.io/badge/-@serbis-0077B5?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/serbis/" alt="LinkedIn Badge"></a> <a href="https://dev.to/spiderpig86"><img src="https://img.shields.io/badge/-@spiderpig86-0A0A0A?style=flat-square&amp;labelColor=0A0A0A&amp;logo=dev.to&amp;link=https://dev.to/spiderpig86" alt="DevTo Badge"></a> <a href="https://open.spotify.com/user/1235099575"><img src="https://img.shields.io/badge/-@Stanley%20Lim-1ED760?style=flat-square&amp;labelColor=fff&amp;logo=Spotify&amp;link=https://open.spotify.com/user/1235099575" alt="Spotify Badge"></a></p>
-<p>🍌 Don't forget to get some Potassium 🍌</p>
-<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
-<h2>⚡️ A Few Quick Facts</h2>
-<ul>
-<li>🔭 I’m currently working on <a href="https://github.com/Spiderpig86/Cirrus">Cirrus</a>.</li>
-<li>🧐 Learning about <strong>serverless architectures</strong>, <strong>distributed systems</strong>, and a bit of <strong>ML</strong>.</li>
-<li>👨‍💻 Most of my projects are available on <a href="https://github.com/Spiderpig86">Github</a>.</li>
-<li>📝 I <del>regularly</del> write articles on <a href="https://blog.stanleylim.me">my blog</a>.</li>
-<li>💬 Ping me about <strong>react, koa, security, and cloud stuff</strong>.</li>
-<li>📙 Check out my <a href="https://www.stanleylim.me/resume/resume.pdf">resume</a>.</li>
-<li>🎉 Fun Fact: 我也会讲中文。</li>
-</ul>
-<h2>✒️ Recent Posts</h2>
-<details>
-    <summary>Explore</summary>
-    <li><a target="_blank" href="https://blog.stanleylim.me/maximizing-efficiency-and-impact---why-i-choose-mermaid-for-graph-creation">Maximizing Efficiency and Impact - Why I Choose Mermaid for Graph Creation — June 19, 2023</a></li><li><a target="_blank" href="https://blog.stanleylim.me/til-how-casing-can-break-netlify-functions">TIL How Casing Can Break Netlify Functions — February 27, 2023</a></li><li><a target="_blank" href="https://blog.stanleylim.me/godaddy-redirect-hack">GoDaddy Redirect Hack — December 20, 2022</a></li><li><a target="_blank" href="https://blog.stanleylim.me/airpods-not-charging-on-windows">Airpods Not Charging on Windows — August 19, 2022</a></li><li><a target="_blank" href="https://blog.stanleylim.me/the-fastest-way-to-develop-and-deploy-your-next-project">⚡ The Fastest Way to Develop and Deploy Your Next Project — June 09, 2022</a></li>
-</details>
-<p><a target="_blank" href="https://blog.stanleylim.me">Read More</a></p>
-<h2>🚀 Some Tools I Use</h2>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular-js" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="vue" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="25" />
-<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-plain.svg" alt="cucumber" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-plain.svg" alt="heroku" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/travis/travis-plain.svg" alt="travis" width="25" />
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" alt="aws" width="25" />
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="25" />
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="25" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="25" />
-</p>
-<img src="https://github-readme-stats.vercel.app/api?username=spiderpig86&show_icons=true&count_private=true" alt="spiderpig86" />
-<p><a href="http://hits.dwyl.com/spiderpig86/spiderpig86/spiderpig86.svg?style=flat-square"><img src="https://hits.dwyl.com/spiderpig86/spiderpig86/spiderpig86.svg?style=flat-square" alt="HitCount"></a></p>
+# Projet d'Analyse de Données : quels facteurs influencent la note en statistique ?
+
+Université Hassan II · FSBM Casablanca · Module *Analyse de Données et classification* · Pr. CHEMLAL Yman · 2026-2027
+
+Analyse de 300 étudiants (Biologie, Chimie, Informatique) avec les trois méthodes du cours : **régression linéaire simple**, **ANOVA à un facteur**, **khi-deux d'indépendance** (+ bonus de l'énoncé : régression multiple, Kruskal-Wallis).
+
+**Sources utilisées, et elles seules** : l'énoncé du projet (zones TODO), le squelette `projet_etudiant.py`, `donnees_projet.csv` et les polycopiés de cours (parties 1 à 6). Notations et formules sont celles du cours (y = ax + b, SSbtw/SSwi, σ calculé avec division par n, force de r : faible 0–0,3 / modérée 0,3–0,7 / forte 0,7–1, etc.).
+Les données sont simulées ; **aucune donnée n'a été générée ni remplacée** : le fichier original n'est jamais modifié.
+
+## Contenu
+
+| Fichier | Rôle |
+|---|---|
+| `rapport_projet_statistique.pdf` | Rapport (7 pages). **Compléter noms et groupe sur la page de garde.** |
+| `projet_etudiant.ipynb` | Notebook complet, déjà exécuté |
+| `projet_etudiant.py` | Même code en script (cellules `# %%`), squelette de l'énoncé complété |
+| `donnees_projet.csv` | Données originales, intactes |
+| `donnees_projet_prepare.csv` | Colonnes originales + `heures_etude_clean` + `valeur_aberrante_heures_etude` |
+| `figures/` | 8 graphiques (PNG) |
+| `resultats.json` | Résultats clés exportés par le script (source des chiffres du rapport) |
+| `construire_notebook.py`, `generer_rapport.py` | Reconstruisent le notebook et le PDF |
+| `requirements.txt` | Dépendances |
+
+## Exécution
+
+```bash
+pip install -r requirements.txt        # Python >= 3.9
+python projet_etudiant.py              # toute l'analyse ; régénère figures/, CSV préparé, resultats.json
+jupyter notebook projet_etudiant.ipynb # ou ouvrir le notebook (Restart & Run All)
+
+# Optionnel
+python construire_notebook.py          # reconstruit le notebook exécuté
+python generer_rapport.py              # reconstruit le PDF (police DejaVu, chemin Linux : adapter FD sous Windows/macOS)
+```
+`donnees_projet.csv` doit être dans le même dossier que le script. Aucun aléa : résultats identiques à chaque exécution.
+
+## Démarche
+
+1. **Nettoyage** (collecter → nettoyer → analyser → décider) : 6 valeurs manquantes (`heures_etude`) et 4 (`heures_sommeil`) → lignes retirées uniquement dans l'analyse qui utilise la variable, sans imputation. 1 valeur aberrante (étudiant n° 18 : 95 h/semaine, Z ≈ 14) → **isolée** (colonne indicatrice + `heures_etude_clean`), ni corrigée ni supprimée du fichier, conformément au conseil du cours (partie 2 : « isolez-les »). Effet mesuré : r = 0,40 avec, 0,68 sans.
+2. **Pour chaque test** : H0/H1, α = 0,05, conditions, calcul à la main avec les formules du cours, comparaison avec scipy (`assert` dans le code), décision (valeur critique **et** p-value), interprétation.
+
+## Résultats principaux
+
+| Méthode | Résultat |
+|---|---|
+| Régression simple (n = 293) | note = 0,544 × heures + 6,20 ; r = 0,68 (modérée) ; R² = 0,46 ; pente significative (p < 0,0001), IC 95 % [0,48 ; 0,61] ; prédiction 10 h : 11,65 ; 40 h : impossible (hors plage, > 20) ; résidus OK (Shapiro p = 0,49) |
+| Régression multiple (bonus) | + moyenne au bac : R² = 0,51 |
+| ANOVA (n = 300) | F(2 ; 297) = 29,8 > F critique 3,03 ; p < 0,0001 ; η² = 0,17 ; Tukey : Informatique > Biologie > Chimie ; Kruskal-Wallis concordant |
+| Khi-2 logement × assiduité | χ² = 42,2 > 9,49 (ddl 4) ; p < 0,0001 ; V = 0,27 → variables dépendantes |
+| Khi-2 sexe × filière | χ² = 1,64 < 5,99 (ddl 2) ; p = 0,44 ; V = 0,07 → H0 non rejetée |
+
+Ces résultats décrivent des **associations**, non des causalités (partie 3, ch. 14), sur des données simulées.
+
+## Points à connaître
+
+* **Demandés par l'énoncé mais non détaillés dans les polycopiés fournis** : test de r et test de la pente (statistique t de Student), intervalle de confiance de la pente, tests de Shapiro-Wilk et de Levene, Tukey HSD, condition E ≥ 5, V de Cramér, Kruskal-Wallis. Ils sont inclus parce que les TODO les exigent ; les formules utilisées sont rappelées dans le notebook.
+* **Retiré par rapport à la première version** (car absent de l'énoncé et du cours) : corrélation de Spearman, courbe quadratique, distance de Cook, test de Levene sur les résidus, test de Welch sur les valeurs manquantes, ω², f de Cohen, ε², test de Bartlett, intervalles de prédiction, R² ajusté et tests F de la régression multiple, résidus standardisés du khi-2, graphique de Tukey, histogramme des résidus, seuils de Cohen pour η².
